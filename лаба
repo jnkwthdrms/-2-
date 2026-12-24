@@ -1,0 +1,14 @@
+import math
+
+x = 0.4
+n = int(input("введите n: "))
+
+s = 0
+term = 1
+for k in range(n):
+    s += term
+    term *= 2 * x / (k + 1)
+
+print("ряд:   ", s)
+print("точное:", math.exp(2 * x))
+print("погрешность:", abs(s - math.exp(2 * x)))
